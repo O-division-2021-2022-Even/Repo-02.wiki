@@ -1,4 +1,4 @@
-|sl.no|    name    |   usn   |roll no.|ph.no|
+|Sl.no|    Name    |   USN   |Roll no.|Ph.no|
 |-----|------------|---------|--------|-----|
 |1|Rohan Bhandari|01fe21bec170|1553|9686312160|
 |2|Shivraj Haligoudar|01fe21bee076|1534|8904305031|
