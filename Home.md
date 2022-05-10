@@ -1,1 +1,1 @@
-![stamping machine](https://printellautomation.com/wp-content/uploads/2020/05/Pneumatic-Hot-Stamping-Machine-scaled.jpg)
+https://printellautomation.com/wp-content/uploads/2020/05/Pneumatic-Hot-Stamping-Machine-scaled.jpg
