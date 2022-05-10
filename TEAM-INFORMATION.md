@@ -1,3 +1,3 @@
-|-----|-----|----|------|
-|si.no|NAME|usn number|contcat number|
-|1|rohan|170|9686312160|
+|si.no|name|usn|
+|-----|----|---|
+|1|rohan|170|
