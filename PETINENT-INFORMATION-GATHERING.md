@@ -5,8 +5,7 @@ Stamping technique is also used not only for stamping on papers but also on some
 Here in this course we are assigned with the task of making such a machine which stamps on the sweets and chocolates effectively.
 
 
-![stamping machine](https://www.google.com/url?sa=i&url=https%3A%2F%2Fxmbestlink.en.made-in-china.com%2Fproduct%2FKBfxktYuJPhq%2FChina-Hydraulic-Stone-Stamping-Machine-for-Paving-Cobble.html&psig=AOvVaw0ojcQC8UeM0LWs5wDvEKp2&ust=1652342367125000&source=images&cd=vfe&ved=2ahUKEwikvf6P_db3AhVnR2wGHYubBDQQjRx6BAgAEAs)# STAMPING MACHINE
-
+![stamping machine](https://www.google.com/url?sa=i&url=https%3A%2F%2Fxmbestlink.en.made-in-china.com%2Fproduct%2FKBfxktYuJPhq%2FChina-Hydraulic-Stone-Stamping-Machine-for-Paving-Cobble.html&psig=AOvVaw0ojcQC8UeM0LWs5wDvEKp2&ust=1652342367125000&source=images&cd=vfe&ved=2ahUKEwikvf6P_db3AhVnR2wGHYubBDQQjRx6BAgAEAs)
 
 
 A typical stamping machine works like how it is shown in the below video.
