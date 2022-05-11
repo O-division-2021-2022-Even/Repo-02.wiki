@@ -11,3 +11,5 @@ Here in this course we are assigned with the task of making such a machine which
 A typical stamping machine works like how it is shown in the below video.
 
 https://youtu.be/aDD_xUXMlhs
+![image](https://user-images.githubusercontent.com/105143327/167800872-8c4b88e9-56d8-409b-bc89-2558ccc1466c.png)
+
