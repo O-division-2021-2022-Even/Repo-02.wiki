@@ -1,4 +1,4 @@
-# STAMPING MACHINE
+# Stamping machine
 ## INTRODUCTION
  Stamping machine is a machine which reduces human efforts and does the work of stamping on papers and other materials.
 Stamping technique is also used not only for stamping on papers but also on some other materials like chocolates and sweets for making the impression of their company's Symbol etc.,
@@ -6,9 +6,7 @@ Here in this course we are assigned with the task of making such a machine which
 
 Stamping machine
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fxmbestlink.en.made-in-china.com%2Fproduct%2FKBfxktYuJPhq%2FChina-Hydraulic-Stone-Stamping-Machine-for-Paving-Cobble.html&psig=AOvVaw0ojcQC8UeM0LWs5wDvEKp2&ust=1652342367125000&source=images&cd=vfe&ved=2ahUKEwikvf6P_db3AhVnR2wGHYubBDQQjRx6BAgAEAs
-
-
+![stamping machine](https://www.google.com/url?sa=i&url=https%3A%2F%2Fxmbestlink.en.made-in-china.com%2Fproduct%2FKBfxktYuJPhq%2FChina-Hydraulic-Stone-Stamping-Machine-for-Paving-Cobble.html&psig=AOvVaw0ojcQC8UeM0LWs5wDvEKp2&ust=1652342367125000&source=images&cd=vfe&ved=2ahUKEwikvf6P_db3AhVnR2wGHYubBDQQjRx6BAgAEAs)# STAMPING MACHINE
 
 
 
