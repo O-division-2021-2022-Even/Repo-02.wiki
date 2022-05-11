@@ -6,7 +6,9 @@ Here in this course we are assigned with the task of making such a machine which
 
 Stamping machine
 
-https://images.app.goo.gl/v3QuhXZdBaXt1w8Y6
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fxmbestlink.en.made-in-china.com%2Fproduct%2FKBfxktYuJPhq%2FChina-Hydraulic-Stone-Stamping-Machine-for-Paving-Cobble.html&psig=AOvVaw0ojcQC8UeM0LWs5wDvEKp2&ust=1652342367125000&source=images&cd=vfe&ved=2ahUKEwikvf6P_db3AhVnR2wGHYubBDQQjRx6BAgAEAs
+
+
 
 
 
